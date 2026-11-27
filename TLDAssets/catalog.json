@@ -231,9 +231,9 @@
   },
   {
    "id": "FoodPackBySeagull",
-   "zip": "FoodPackByEMPEROR-1.1.13.zip",
-   "version": "1.1.13",
-   "size": 629286063,
+   "zip": "FoodPackByEMPEROR-1.1.14.zip",
+   "version": "1.1.14",
+   "size": 629286083,
    "detect": "Mods/FoodPackByEMPEROR.dll",
    "legacy": {
     "dll": "Mods/FoodPackBySeagull.dll",
