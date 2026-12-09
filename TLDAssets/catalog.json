@@ -21,8 +21,8 @@
   "ModSettings": {
    "zip": "ModSettings.zip",
    "path": "Mods/ModSettings.dll",
-   "note": "2.2.5 Digitalzombie, zeobviouslyfakeacc (MIT)",
-   "version": "2.2.5"
+   "note": "2.2.6 Digitalzombie, zeobviouslyfakeacc (MIT)",
+   "version": "2.2.6"
   },
   "ComplexLogger": {
    "zip": "ComplexLogger.zip",

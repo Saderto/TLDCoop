@@ -1,6 +1,6 @@
-# ModSettings 2.2.5
+# ModSettings 2.2.6
 
 Без изменений / unchanged. Авторы / authors: Digitalzombie, zeobviouslyfakeacc (MIT).
 Исходник / source: https://github.com/DigitalzombieTLD/ModSettings (форк / fork of https://github.com/zeobviouslyfakeacc/ModSettings).
-Версия 2.2.5 у авторов на GitHub не выложена отдельным релизом, поэтому готовая dll лежит в моём релизе.
-Version 2.2.5 has no release on the authors' GitHub, so the built dll is attached to my release.
+Официальный релиз 2.2.6 для The Long Dark 2.61: https://github.com/DigitalzombieTLD/ModSettings/releases/tag/v2.2.6. DLL в архиве взята из этого релиза без изменений.
+Official 2.2.6 release for The Long Dark 2.61: https://github.com/DigitalzombieTLD/ModSettings/releases/tag/v2.2.6. The DLL in the archive is unchanged from this release.

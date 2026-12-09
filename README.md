@@ -81,7 +81,7 @@ is kept next to it as `globalgamemanagers.smokes_bak`).
 В папке `Libraries` и в релизе / in `Libraries` and in the release:
 - `ComplexLogger.zip`: ComplexLogger 1.0.10, исправлен для игры 2.58+ и MelonLoader 0.7 (EMPEROR); оригинал The Illusion,
   https://github.com/Arkhorse/Complex-Logger, MIT / fixed for game 2.58+ and MelonLoader 0.7; original by The Illusion, MIT.
-- `ModSettings.zip`: ModSettings 2.2.5 без изменений, авторы Digitalzombie и zeobviouslyfakeacc, MIT / unchanged, MIT.
+- `ModSettings.zip`: ModSettings 2.2.6 без изменений, авторы Digitalzombie и zeobviouslyfakeacc, MIT / unchanged, MIT. [Официальный релиз / Official release (TLD 2.61)](https://github.com/DigitalzombieTLD/ModSettings/releases/tag/v2.2.6).
 
 AfflictionComponent (https://github.com/TLD-Mods/AfflictionComponent), ModData (https://github.com/dommrogers/ModData), ModComponent
 (https://github.com/dommrogers/ModComponent) и AlcoholMod (https://github.com/No3371/AlcoholMod, версия 3.0.1 / version 3.0.1)
