@@ -8,7 +8,9 @@ Container labels for The Long Dark. Your own labels and colours on lockers and b
 
 ![Подпись и её цвет в окне контейнера / The label and its colour in the container window](screenshot2.jpg)
 
-Версия / Version: **0.6.1**. Игра 2.60, MelonLoader 0.7.2 (0.7.3 тоже подходит) / Game 2.60, MelonLoader 0.7.2 (0.7.3 works too).
+Версия / Version: **0.6.1**. Игра 2.60 и 2.61, MelonLoader 0.7.2 (0.7.3 тоже подходит) / Game 2.60 and 2.61, MelonLoader 0.7.2 (0.7.3 works too).
+
+На 2.61 проверены переименование контейнеров, отображение цвета и сохранение подписи. / Renaming, colour display and label persistence tested on 2.61.
 
 ## Скачать и установить / Download and install
 
