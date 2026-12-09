@@ -81,12 +81,14 @@ is kept next to it as `globalgamemanagers.smokes_bak`).
 В папке `Libraries` и в релизе / in `Libraries` and in the release:
 - `ComplexLogger.zip`: ComplexLogger 1.0.10, исправлен для игры 2.58+ и MelonLoader 0.7 (EMPEROR); оригинал The Illusion,
   https://github.com/Arkhorse/Complex-Logger, MIT / fixed for game 2.58+ and MelonLoader 0.7; original by The Illusion, MIT.
-- `ModSettings.zip`: ModSettings 2.2.6 без изменений, авторы Digitalzombie и zeobviouslyfakeacc, MIT / unchanged, MIT. [Официальный релиз / Official release (TLD 2.61)](https://github.com/DigitalzombieTLD/ModSettings/releases/tag/v2.2.6).
 
-AfflictionComponent (https://github.com/TLD-Mods/AfflictionComponent), ModData (https://github.com/dommrogers/ModData), ModComponent
+ModSettings ([официальный релиз / official release v2.2.6](https://github.com/DigitalzombieTLD/ModSettings/releases/tag/v2.2.6), проверен для TLD 2.61 / tested with TLD 2.61), AfflictionComponent (https://github.com/TLD-Mods/AfflictionComponent), ModData (https://github.com/dommrogers/ModData), ModComponent
 (https://github.com/dommrogers/ModComponent) и AlcoholMod (https://github.com/No3371/AlcoholMod, версия 3.0.1 / version 3.0.1)
 берите у авторов; лаунчер скачивает их оттуда сам и не трогает библиотеку, поставленную вами вручную /
 get them from their authors; the launcher downloads them from there and never replaces a library you installed yourself.
+
+`ModSettings.dll` скачивается непосредственно из официального релиза `v2.2.6`; при ручной установке положите его в `Mods`. Старый `ModSettings.zip` оставлен в релизе только для совместимости со встроенными каталогами старых лаунчеров. /
+`ModSettings.dll` is downloaded directly from official release `v2.2.6`; for manual installation, place it in `Mods`. The legacy `ModSettings.zip` remains in the release only for compatibility with older launchers' embedded catalogs.
 
 ## Лаунчер / Launcher
 

@@ -19,10 +19,11 @@
    "path": "Mods/ModData.dll"
   },
   "ModSettings": {
-   "zip": "ModSettings.zip",
+   "repo": "DigitalzombieTLD/ModSettings",
+   "tag": "v2.2.6",
+   "asset": "ModSettings.dll",
    "path": "Mods/ModSettings.dll",
-   "note": "2.2.6 Digitalzombie, zeobviouslyfakeacc (MIT)",
-   "version": "2.2.6"
+   "note": "2.2.6 Digitalzombie, zeobviouslyfakeacc (MIT); pinned: tested with TLD 2.61"
   },
   "ComplexLogger": {
    "zip": "ComplexLogger.zip",
