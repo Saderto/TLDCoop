@@ -30,7 +30,7 @@ does it when updating. Game saves are kept: their keys did not change.
 | `SmokehouseByEMPEROR` | плагин `SmokesAudioOnByEMPEROR.dll` в папке `Plugins` для звука кипения котла (лаунчер ставит его сам) / the `SmokesAudioOnByEMPEROR.dll` plugin in `Plugins` for the kettle's boiling sound (the launcher installs it) |
 | `FoodPackByEMPEROR` | Новая еда и напитки с эффектами / New food and drinks with effects |
 | `FoodBalanceByEMPEROR` | Ползунки: сколько еды разных модов на картах и в контейнерах / Sliders: how much food of each food mod spawns on maps and in containers |
-| `ContainerLabelsByEMPEROR` | Подписи на контейнерах / Labels on containers |
+| `ContainerLabelsByEMPEROR` | Подписи на контейнерах / Labels on containers. Проверено на TLD 2.61: переименование, цвета и сохранение / Tested on TLD 2.61: renaming, colours and persistence. |
 | `InventorySearchByEMPEROR` | Поиск в инвентаре / Inventory search |
 | `MarkersByEMPEROR` | Метки на тропах / Trail markers |
 | `TLDAssets` | Лаунчер, список модов для него и автообновление / The launcher, its mod list and the auto update |
