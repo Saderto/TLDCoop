@@ -263,9 +263,9 @@
   },
   {
    "id": "FoodBalanceBySeagull",
-   "zip": "FoodBalanceByEMPEROR.zip",
-   "version": "1.0.7",
-   "size": 18357,
+   "zip": "FoodBalanceByEMPEROR-1.0.8.zip",
+   "version": "1.0.8",
+   "size": 16417,
    "detect": "Mods/FoodBalanceByEMPEROR.dll",
    "legacy": {
     "dll": "Mods/FoodBalanceBySeagull.dll",
