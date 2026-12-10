@@ -8,6 +8,13 @@ our own match and box in your hands, and the labels you have collected show in t
 
 ![Коробки и этикетки / Boxes and labels](preview.jpg)
 
+## Версия 0.3.6 / Version 0.3.6
+
+Исправлена совместимость с TLD 2.61, проверено в игре. Версия пакета 0.3.6 (DLL 0.3.5); игровой контент без изменений.
+Fixed compatibility with TLD 2.61, tested in-game. Package version 0.3.6 (DLL 0.3.5); game content unchanged.
+
+[Скачать / Download 0.3.6](https://github.com/Saderto/TLDCoop/releases/download/v1.0/MatchboxesByEMPEROR-0.3.6.zip) · [0.3.5 (TLD 2.60)](https://github.com/Saderto/TLDCoop/releases/download/v1.0/MatchboxesByEMPEROR.zip)
+
 ## Коробки / Boxes
 
 | Вид / Kind | Спичек / Matches |

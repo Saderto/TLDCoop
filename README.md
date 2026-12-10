@@ -20,9 +20,9 @@ does it when updating. Game saves are kept: their keys did not change.
 |---|---|
 | `SmokesByEMPEROR` | Сигареты, сигары, сигариллы, трубки, зажигалки / Cigarettes, cigars, cigarillos, pipes, lighters |
 | `SmokehouseByEMPEROR` | Коптильня, котёл для консервов и стол для колбас / Smokehouse, canning kettle and sausage table |
-| `FeatsByEMPEROR` | Новые подвиги / New feats |
+| `FeatsByEMPEROR` | Новые подвиги (проверено на TLD 2.61) / New feats (tested on TLD 2.61) |
 | `JellyfishByEMPEROR` | Медузы северного моря: банка, аквариум, свечение (0.2.16, исправлен повторный спавн банок, проверено на TLD 2.61) / Jellyfish of the northern sea: jar, aquarium, glow (0.2.16, fixed repeated jar spawning, tested on TLD 2.61) |
-| `MatchboxesByEMPEROR` | Спичечные коробки: 120 этикеток для коллекции / Matchboxes: 120 collectible labels |
+| `MatchboxesByEMPEROR` | Спичечные коробки: 120 этикеток для коллекции (0.3.6, проверено на TLD 2.61) / Matchboxes: 120 collectible labels (0.3.6, tested on TLD 2.61) |
 | `SnacksByEMPEROR` | Снеки: 1546 видов от 159 марок, свои эффекты / Snacks: 1546 kinds from 159 brands, own effects |
 | `NoodlesByEMPEROR` | Лапша: 280 видов от 92 марок, свои эффекты / Noodles: 280 kinds from 92 brands, own effects |
 | `TeaCoffeeByEMPEROR` | Чай и кофе: 283 напитка в своей посуде, свои эффекты / Tea and coffee: 283 drinks in their own vessels, own effects |
@@ -31,7 +31,7 @@ does it when updating. Game saves are kept: their keys did not change.
 | `FoodPackByEMPEROR` | Новая еда и напитки с эффектами / New food and drinks with effects |
 | `FoodBalanceByEMPEROR` | Ползунки: сколько еды разных модов на картах и в контейнерах / Sliders: how much food of each food mod spawns on maps and in containers |
 | `ContainerLabelsByEMPEROR` | Подписи на контейнерах / Labels on containers. Проверено на TLD 2.61: переименование, цвета и сохранение / Tested on TLD 2.61: renaming, colours and persistence. |
-| `InventorySearchByEMPEROR` | Поиск в инвентаре / Inventory search |
+| `InventorySearchByEMPEROR` | Поиск в инвентаре (проверено на TLD 2.61) / Inventory search (tested on TLD 2.61) |
 | `MarkersByEMPEROR` | Метки на тропах, дальность 10–5000 м (0.4.7, проверено на TLD 2.61) / Trail markers, range 10–5000 m (0.4.7, tested on TLD 2.61) |
 | `TLDAssets` | Лаунчер, список модов для него и автообновление / The launcher, its mod list and the auto update |
 
