@@ -335,9 +335,9 @@
   },
   {
    "id": "MarkersBySeagull",
-   "zip": "MarkersByEMPEROR.zip",
-   "version": "0.4.6",
-   "size": 107681,
+   "zip": "MarkersByEMPEROR-0.4.7.zip",
+   "version": "0.4.7",
+   "size": 114789,
    "detect": "Mods/MarkersByEMPEROR.dll",
    "legacy": {
     "dll": "Mods/MarkersBySeagull.dll",
@@ -351,7 +351,13 @@
    "desc": {
     "ru": "Вешки-метки: ставьте их на тропах, чтобы не заблудиться; можно показать на карте.",
     "en": "Trail markers you place so you don't get lost; can be shown on the map."
-   }
+   },
+   "needs": [
+    "ModSettings"
+   ],
+   "keep": [
+    "Mods/MarkersByEMPEROR/settings.json"
+   ]
   },
   {
    "id": "TLDTrainer",

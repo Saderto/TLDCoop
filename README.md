@@ -32,7 +32,7 @@ does it when updating. Game saves are kept: their keys did not change.
 | `FoodBalanceByEMPEROR` | Ползунки: сколько еды разных модов на картах и в контейнерах / Sliders: how much food of each food mod spawns on maps and in containers |
 | `ContainerLabelsByEMPEROR` | Подписи на контейнерах / Labels on containers. Проверено на TLD 2.61: переименование, цвета и сохранение / Tested on TLD 2.61: renaming, colours and persistence. |
 | `InventorySearchByEMPEROR` | Поиск в инвентаре / Inventory search |
-| `MarkersByEMPEROR` | Метки на тропах / Trail markers |
+| `MarkersByEMPEROR` | Метки на тропах, дальность 10–5000 м (0.4.7, проверено на TLD 2.61) / Trail markers, range 10–5000 m (0.4.7, tested on TLD 2.61) |
 | `TLDAssets` | Лаунчер, список модов для него и автообновление / The launcher, its mod list and the auto update |
 
 ## Файлы из игры / Game files
@@ -62,6 +62,7 @@ original sources were lost): it builds and works the same, but has no comments a
 | `NoodlesByEMPEROR` | AfflictionComponent (+ ComplexLogger, ModData и ModSettings, их требует сам AfflictionComponent / required by AfflictionComponent itself) |
 | `TeaCoffeeByEMPEROR` | AfflictionComponent (+ ComplexLogger, ModData и ModSettings, их требует сам AfflictionComponent / required by AfflictionComponent itself) |
 | `ContainerLabelsByEMPEROR` | ModData |
+| `MarkersByEMPEROR` | ModSettings |
 | остальные / the rest | ничего / nothing |
 
 `TLDCompat258.zip` (папка `UserLibs`, код в `TrainerByEMPEROR/Compat`): прослойка для старых чужих модов (ComplexLogger, FoodPackByTKG,

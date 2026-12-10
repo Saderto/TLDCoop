@@ -46,7 +46,7 @@ internal static class Config
 				Raw raw = JsonSerializer.Deserialize<Raw>(File.ReadAllText(path));
 				if (raw != null)
 				{
-					Range = Math.Clamp(raw.Range, 10f, 1000f);
+					Range = Math.Clamp(raw.Range, 10f, 5000f);
 					HudOn = raw.Hud;
 				}
 			}

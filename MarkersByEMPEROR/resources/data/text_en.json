@@ -1,0 +1,6 @@
+{
+  "MARKERS_TRAIL_NAME": "Trail Marker",
+  "MARKERS_TRAIL_DESC": "A sharpened pole with a strip of blaze-orange cloth. Plant it in the snow to mark a trail, a stash or a turn. Markers show on screen within the distance selected in the settings, even in a blizzard.",
+  "MARKERS_RANGE_NAME": "Marker display distance (m)",
+  "MARKERS_RANGE_DESC": "Maximum distance at which a trail marker icon is shown on screen. Default: 150 m."
+}
