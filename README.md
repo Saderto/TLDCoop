@@ -21,7 +21,7 @@ does it when updating. Game saves are kept: their keys did not change.
 | `SmokesByEMPEROR` | Сигареты, сигары, сигариллы, трубки, зажигалки / Cigarettes, cigars, cigarillos, pipes, lighters |
 | `SmokehouseByEMPEROR` | Коптильня, котёл для консервов и стол для колбас / Smokehouse, canning kettle and sausage table |
 | `FeatsByEMPEROR` | Новые подвиги / New feats |
-| `JellyfishByEMPEROR` | Медузы северного моря: банка, аквариум, свечение / Jellyfish of the northern sea: jar, aquarium, glow |
+| `JellyfishByEMPEROR` | Медузы северного моря: банка, аквариум, свечение (0.2.16, исправлен повторный спавн банок, проверено на TLD 2.61) / Jellyfish of the northern sea: jar, aquarium, glow (0.2.16, fixed repeated jar spawning, tested on TLD 2.61) |
 | `MatchboxesByEMPEROR` | Спичечные коробки: 120 этикеток для коллекции / Matchboxes: 120 collectible labels |
 | `SnacksByEMPEROR` | Снеки: 1546 видов от 159 марок, свои эффекты / Snacks: 1546 kinds from 159 brands, own effects |
 | `NoodlesByEMPEROR` | Лапша: 280 видов от 92 марок, свои эффекты / Noodles: 280 kinds from 92 brands, own effects |

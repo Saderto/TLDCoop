@@ -236,13 +236,13 @@ internal static class SavePatch
 [HarmonyPatch(typeof(SaveGameSystem), nameof(SaveGameSystem.RestoreGlobalData))]
 internal static class LoadPatch
 {
-    static void Postfix() => Tanks.Load();
+    static void Postfix() { Loot.Reset(); Tanks.Load(); }
 }
 
 [HarmonyPatch(typeof(GameManager), nameof(GameManager.LaunchSandbox))]
 internal static class NewGamePatch
 {
-    static void Prefix() => Tanks.Reset();
+    static void Prefix() { Loot.Reset(); Tanks.Reset(); }
 }
 
 /// <summary>Clicking a standing aquarium (or picking it up) opens its window; it is taken or moved only empty.</summary>

@@ -12,6 +12,16 @@ and glows. It gives no food, bait or other benefit: it is just a beautiful thing
 
 ![Аквариум и банки с медузами в игре / The aquarium and jellyfish jars in the game](screenshot.jpg)
 
+## Версия 0.2.16 / Version 0.2.16
+
+- Исправлено повторное появление пустых банок при загрузке локаций и в красных ящиках забытых вещей. Теперь банка может появиться только при первом обыске подходящего обычного контейнера; шанс не изменён (около 2,7%, на побережье 6,7%). Уже найденные банки и сохранения остаются нетронутыми.
+- Исправлена совместимость с The Long Dark 2.61. Проверено в игре.
+
+- Fixed repeated empty-jar spawning during scene loading and in red lost-and-found boxes. A jar can now spawn only on the first search of an eligible normal container; chances are unchanged (about 2.7%, 6.7% on the coast). Existing jars and saves are left intact.
+- Fixed compatibility with The Long Dark 2.61. Tested in-game.
+
+[Скачать / Download 0.2.16](https://github.com/Saderto/TLDCoop/releases/download/v1.0/JellyfishByEMPEROR-0.2.16.zip) · [0.2.15 (TLD 2.60)](https://github.com/Saderto/TLDCoop/releases/download/v1.0/JellyfishByEMPEROR.zip)
+
 ## Как поймать / How to catch one
 
 - Только на морском льду: Coastal Highway, Desolation Point, Bleak Inlet, Forsaken Airfield. В озёрах и реках медуз нет.
@@ -65,6 +75,6 @@ comb jelly, шлемовидная медуза / helmet jellyfish (только
 
 ## Файлы / Files
 
-`Mods/JellyfishByEMPEROR.dll` и папка / and the folder `Mods/JellyfishByEMPEROR` (`meshes`, `textures`, `icons`, `saves`).
+`Mods/JellyfishByEMPEROR.dll` и папка / and the folder `Mods/JellyfishByEMPEROR` (`meshes`, `textures`, `icons`; `saves` создаётся игрой / is created during gameplay).
 Все модели и текстуры сделаны с нуля кодом (`tools/models.py`, `tools/render.py`), из игры ничего не взято. Тексты на русском и английском.
 All models and textures are made from scratch by code (`tools/models.py`, `tools/render.py`); nothing is taken from the game. Russian and English texts.

@@ -181,7 +181,7 @@ internal static class InstantiatePatch
     }
 }
 
-[HarmonyPatch(typeof(GearItem), nameof(GearItem.InstantiateAndDeserializeGearItem), new[] { typeof(string), typeof(string), typeof(Transform), typeof(bool), typeof(bool) })]
+[HarmonyPatch(typeof(GearItem), nameof(GearItem.InstantiateAndDeserializeGearItem), new[] { typeof(string), typeof(string), typeof(Transform), typeof(bool), typeof(Il2CppSystem.Action<GearItem>) })]
 internal static class LoadFromTextPatch
 {
     static void Prefix(ref string prefabName, out Def? __state)
@@ -198,7 +198,7 @@ internal static class LoadFromTextPatch
     }
 }
 
-[HarmonyPatch(typeof(GearItem), nameof(GearItem.InstantiateAndDeserializeGearItem), new[] { typeof(string), typeof(GearItemSaveDataProxy), typeof(Transform), typeof(bool), typeof(bool) })]
+[HarmonyPatch(typeof(GearItem), nameof(GearItem.InstantiateAndDeserializeGearItem), new[] { typeof(string), typeof(GearItemSaveDataProxy), typeof(Transform), typeof(bool), typeof(Il2CppSystem.Action<GearItem>) })]
 internal static class LoadFromProxyPatch
 {
     static void Prefix(ref string prefabName, out Def? __state)
@@ -265,19 +265,19 @@ internal static class ReferencePatches
         return false;
     }
 
-    [HarmonyPrefix, HarmonyPatch(typeof(GearItem), nameof(GearItem.InstantiateAndDeserializeGearItem), new[] { typeof(AssetReference), typeof(string), typeof(Transform), typeof(bool), typeof(bool) })]
-    static bool LoadText(AssetReference assetReference, string serializedGearItem, Transform parent, bool applyPositioningFix, bool instantiatedInContainer, ref GearItem __result)
+    [HarmonyPrefix, HarmonyPatch(typeof(GearItem), nameof(GearItem.InstantiateAndDeserializeGearItem), new[] { typeof(AssetReference), typeof(string), typeof(Transform), typeof(bool), typeof(Il2CppSystem.Action<GearItem>) })]
+    static bool LoadText(AssetReference assetReference, string serializedGearItem, Transform parent, bool applyPositioningFix, Il2CppSystem.Action<GearItem> preDeserializeCallback, ref GearItem __result)
     {
         if (!Items.FromReference(assetReference, out var name)) return true;
-        __result = GearItem.InstantiateAndDeserializeGearItem(name, serializedGearItem, parent, applyPositioningFix, instantiatedInContainer);
+        __result = GearItem.InstantiateAndDeserializeGearItem(name, serializedGearItem, parent, applyPositioningFix, preDeserializeCallback);
         return false;
     }
 
-    [HarmonyPrefix, HarmonyPatch(typeof(GearItem), nameof(GearItem.InstantiateAndDeserializeGearItem), new[] { typeof(AssetReference), typeof(GearItemSaveDataProxy), typeof(Transform), typeof(bool), typeof(bool) })]
-    static bool LoadProxy(AssetReference assetReference, GearItemSaveDataProxy proxy, Transform parent, bool applyPositioningFix, bool instantiatedInContainer, ref GearItem __result)
+    [HarmonyPrefix, HarmonyPatch(typeof(GearItem), nameof(GearItem.InstantiateAndDeserializeGearItem), new[] { typeof(AssetReference), typeof(GearItemSaveDataProxy), typeof(Transform), typeof(bool), typeof(Il2CppSystem.Action<GearItem>) })]
+    static bool LoadProxy(AssetReference assetReference, GearItemSaveDataProxy proxy, Transform parent, bool applyPositioningFix, Il2CppSystem.Action<GearItem> preDeserializeCallback, ref GearItem __result)
     {
         if (!Items.FromReference(assetReference, out var name)) return true;
-        __result = GearItem.InstantiateAndDeserializeGearItem(name, proxy, parent, applyPositioningFix, instantiatedInContainer);
+        __result = GearItem.InstantiateAndDeserializeGearItem(name, proxy, parent, applyPositioningFix, preDeserializeCallback);
         return false;
     }
 
@@ -338,4 +338,3 @@ internal static class IconPatches
     [HarmonyPostfix, HarmonyPatch(typeof(Utils), nameof(Utils.GetInventoryIconTextureFromPrefabName))]
     static void ByName(string prefabName, ref Texture2D __result) => __result = Icon(prefabName) ?? __result;
 }
-
