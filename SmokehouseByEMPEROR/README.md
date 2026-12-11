@@ -1,5 +1,11 @@
 # SmokehouseByEMPEROR
 
+**0.4.44 (TLD 2.61):** адаптация сохранения и загрузки предметов к новому API игры; основные функции проверены в игре. DLL 0.4.43.
+
+**0.4.44 (TLD 2.61):** item save/load compatibility with the new game API; core functions tested in-game. DLL 0.4.43.
+
+[Скачать / Download 0.4.44](https://github.com/Saderto/TLDCoop/releases/download/v1.0/SmokehouseByEMPEROR-0.4.44.zip) · [Предыдущая версия / Previous version 0.4.43](https://github.com/Saderto/TLDCoop/releases/download/v1.0/SmokehouseByEMPEROR.zip)
+
 Коптильня и заготовки для The Long Dark: бочка-коптильня, котёл для консервов и стол для колбас. Мясо и рыба коптятся
 горячим или холодным способом, консервы варятся в котле, колбасы делаются на столе и потом коптятся в бочке.
 

@@ -28,15 +28,15 @@ internal static class ReferencePatches
 		typeof(string),
 		typeof(Transform),
 		typeof(bool),
-		typeof(bool)
+		typeof(Il2CppSystem.Action<GearItem>)
 	})]
-	private static bool LoadText(AssetReference assetReference, string serializedGearItem, Transform parent, bool applyPositioningFix, bool instantiatedInContainer, ref GearItem __result)
+	private static bool LoadText(AssetReference assetReference, string serializedGearItem, Transform parent, bool applyPositioningFix, Il2CppSystem.Action<GearItem> preDeserializeCallback, ref GearItem __result)
 	{
 		if (!Items.FromReference(assetReference, out string name))
 		{
 			return true;
 		}
-		__result = GearItem.InstantiateAndDeserializeGearItem(name, serializedGearItem, parent, applyPositioningFix, instantiatedInContainer);
+		__result = GearItem.InstantiateAndDeserializeGearItem(name, serializedGearItem, parent, applyPositioningFix, preDeserializeCallback);
 		return false;
 	}
 
@@ -47,15 +47,15 @@ internal static class ReferencePatches
 		typeof(GearItemSaveDataProxy),
 		typeof(Transform),
 		typeof(bool),
-		typeof(bool)
+		typeof(Il2CppSystem.Action<GearItem>)
 	})]
-	private static bool LoadProxy(AssetReference assetReference, GearItemSaveDataProxy proxy, Transform parent, bool applyPositioningFix, bool instantiatedInContainer, ref GearItem __result)
+	private static bool LoadProxy(AssetReference assetReference, GearItemSaveDataProxy proxy, Transform parent, bool applyPositioningFix, Il2CppSystem.Action<GearItem> preDeserializeCallback, ref GearItem __result)
 	{
 		if (!Items.FromReference(assetReference, out string name))
 		{
 			return true;
 		}
-		__result = GearItem.InstantiateAndDeserializeGearItem(name, proxy, parent, applyPositioningFix, instantiatedInContainer);
+		__result = GearItem.InstantiateAndDeserializeGearItem(name, proxy, parent, applyPositioningFix, preDeserializeCallback);
 		return false;
 	}
 

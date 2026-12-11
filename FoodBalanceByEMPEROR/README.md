@@ -8,7 +8,7 @@ Food balance for The Long Dark. Settings sliders: how much food of each food mod
 
 Версия пакета / Package version: **1.0.8** (DLL 1.0.7). Игра 2.60, проверка API и таблицы спавна на 2.61 пройдена / Game 2.60; API and spawn-table checks passed on 2.61. MelonLoader 0.7.2 (0.7.3 тоже подходит / works too).
 
-1.0.8: удалены 35 некорректных записей из `food_sources.json`; сохранены все 189 защищённых записей. DLL без изменений. Реальный спавн на 2.61 ещё требует дополнительной игровой проверки. / Removed 35 invalid entries from `food_sources.json`; all 189 protected entries preserved. DLL unchanged. In-game spawning on 2.61 still needs additional testing.
+1.0.8: удалены 35 некорректных записей из `food_sources.json`; сохранены все 189 защищённых записей. DLL без изменений. Игровая проверка на 2.61 пройдена. / Removed 35 invalid entries from `food_sources.json`; all 189 protected entries preserved. DLL unchanged. In-game testing on 2.61 completed.
 
 ## Ползунки / Sliders
 

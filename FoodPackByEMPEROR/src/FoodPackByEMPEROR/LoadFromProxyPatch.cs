@@ -11,7 +11,7 @@ namespace FoodPackByEMPEROR;
 	typeof(GearItemSaveDataProxy),
 	typeof(Transform),
 	typeof(bool),
-	typeof(bool)
+	typeof(Il2CppSystem.Action<GearItem>)
 })]
 internal static class LoadFromProxyPatch
 {

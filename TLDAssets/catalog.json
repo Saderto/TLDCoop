@@ -64,9 +64,9 @@
  "mods": [
   {
    "id": "SmokesBySeagull",
-   "zip": "SmokesByEMPEROR.zip",
-   "version": "0.1.176",
-   "size": 292502166,
+   "zip": "SmokesByEMPEROR-0.1.177.zip",
+   "version": "0.1.177",
+   "size": 292517947,
    "detect": "Mods/SmokesByEMPEROR.dll",
    "legacy": {
     "dll": "Mods/SmokesBySeagull.dll",
@@ -93,9 +93,9 @@
   },
   {
    "id": "SmokehouseBySeagull",
-   "zip": "SmokehouseByEMPEROR.zip",
-   "version": "0.4.43",
-   "size": 111803361,
+   "zip": "SmokehouseByEMPEROR-0.4.44.zip",
+   "version": "0.4.44",
+   "size": 111775716,
    "detect": "Mods/SmokehouseByEMPEROR.dll",
    "legacy": {
     "dll": "Mods/SmokehouseBySeagull.dll",
@@ -211,9 +211,9 @@
   },
   {
    "id": "TeaCoffeeByEMPEROR",
-   "zip": "TeaCoffeeByEMPEROR.zip",
-   "version": "0.5.9",
-   "size": 512999390,
+   "zip": "TeaCoffeeByEMPEROR-0.5.10.zip",
+   "version": "0.5.10",
+   "size": 513262855,
    "detect": "Mods/TeaCoffeeByEMPEROR.dll",
    "needs": [
     "AfflictionComponent",
@@ -232,9 +232,9 @@
   },
   {
    "id": "FoodPackBySeagull",
-   "zip": "FoodPackByEMPEROR-1.1.14.zip",
-   "version": "1.1.14",
-   "size": 629286083,
+   "zip": "FoodPackByEMPEROR-1.1.15.zip",
+   "version": "1.1.15",
+   "size": 628657865,
    "detect": "Mods/FoodPackByEMPEROR.dll",
    "legacy": {
     "dll": "Mods/FoodPackBySeagull.dll",
