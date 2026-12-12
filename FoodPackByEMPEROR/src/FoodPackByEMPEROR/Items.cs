@@ -86,6 +86,10 @@ public static class Items
 	{
 		string text = "GEAR_Seagull_" + def.Id;
 		g.gameObject.name = text;
+		if (!string.IsNullOrEmpty(def.CardFor))
+		{
+			g.m_DescriptionOverrideLocID = "SEAGULL_" + def.CardFor + "_DESC";
+		}
 		if (!dataByName.TryGetValue(text, out GearItemData value))
 		{
 			value = UnityEngine.Object.Instantiate(g.m_GearItemData);

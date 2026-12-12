@@ -72,9 +72,6 @@ public static class Effects
             float left = until.TryGetValue(id, out var u) && u > now ? u - now : 0f;
             until[id] = now + Math.Min(left + f.Hours * Math.Min(share, 1f), f.Hours * 2f);
             Safe.Debug($"Effect {id}: {until[id] - now:0.00} h after {def.Id} x{share:0.00}");
-            // what it does, said at once: the status panel shows the name, the reading is here
-            try { HUDMessage.AddMessage((Texts.Russian ? f.Ru + ": " + f.RuS : f.En + ": " + f.EnS) + $" ({until[id] - now:0.#} " + (Texts.Russian ? "ч)" : "h)"), 6f, false, false); }
-            catch (Exception e) { Safe.Log("Effect message", e); }
         }
         if (def.Fx.Contains("DryLump")) Body.LumpFrom(def.Id);
         nextCheck = 0f;
@@ -290,6 +287,19 @@ internal static class Body
     /// <summary>Percent of wetness an hour adds to (sweat) or takes from (sugar stove) each worn piece.</summary>
     const float SweatPerHour = 10f, DryPerHour = 25f;
 
+    public static bool Worn(ClothingItem clothing)
+    {
+        var pm = GameManager.GetPlayerManagerComponent();
+        if (pm == null || clothing == null) return false;
+        foreach (var region in regions)
+            foreach (var layer in layers)
+            {
+                var gear = pm.GetClothingInSlot(region, layer);
+                if (gear != null && gear.m_ClothingItem != null && gear.m_ClothingItem.Pointer == clothing.Pointer) return true;
+            }
+        return false;
+    }
+
     public static void Forget() { lastHour = -1f; lastThirst = -1f; }
 
     public static void LumpFrom(string id) { lumpFrom = id; lumpAt = Time.unscaledTime; }
@@ -317,7 +327,6 @@ internal static class Body
                 if (drop > 1.5f && Effects.On("DryLump") && Time.unscaledTime - lumpAt > 3f)
                 {
                     Effects.End("DryLump");
-                    HUDMessage.AddMessage(Texts.Russian ? "Сухой ком прошёл" : "The dry lump is gone", 3f, false, false);
                 }
             }
             lastThirst = t;
@@ -337,7 +346,9 @@ internal static class Body
                     if (ci == null || ci.m_PercentFrozen > 0f) continue;
                     float w = ci.m_PercentWet;
                     if (!sweat && w <= 0f) continue;
-                    ci.m_PercentWet = Mathf.Clamp(w + step, 0f, 100f); n++;
+                    if (sweat) ci.IncreaseWetnessPercent(step);
+                    else ci.Dry(-step);
+                    n++;
                 }
             if (n > 0) Seen.Once((sweat ? "sweat" : "sugar stove") + ", pieces " + n, 0f, step);
         }
@@ -350,7 +361,6 @@ internal static class Body
         if (Time.unscaledTime - lumpAt < 3f || (Defs.Is(gi, out var def) && def.Id == lumpFrom && Time.unscaledTime - lumpAt < 30f)) return;
         Effects.End("DryLump");
         GameManager.GetHungerComponent().AddReserveCalories(-calories * .15f);
-        HUDMessage.AddMessage(Texts.Russian ? $"Сухой ком: −{calories * .15f:0} ккал" : $"Dry lump: −{calories * .15f:0} kcal", 4f, false, false);
     }
 }
 
@@ -404,5 +414,17 @@ internal static class SmokesLink
             Seen.Once("craving held off", 1f, 0f);
         }
         catch (Exception e) { Safe.Log("Smokes craving", e); }
+    }
+}
+
+
+// The game dries clothing every update; without this, ordinary drying erases the sweat before it accumulates.
+[HarmonyPatch(typeof(ClothingItem), nameof(ClothingItem.Dry))]
+internal static class SweatDryPatch
+{
+    static bool Prefix(ClothingItem __instance)
+    {
+        try { return !Effects.On("Sweat") || Effects.On("SugarDry") || !Body.Worn(__instance); }
+        catch (Exception e) { Safe.Log("Sweat drying", e); return true; }
     }
 }

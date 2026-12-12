@@ -21,5 +21,11 @@ internal static class SprintHook
 	{
 		__instance.m_SprintStaminaRecoverPerHour = __state[0];
 		__instance.m_SprintStaminaUsagePerSecond = __state[1];
+
+		if (PlayerMovement.m_UnlimitedSprint) return;
+		float reduction = Fx.V("HeavyBelly");
+		if (!(reduction > 0f && reduction < 1f)) return;
+		float cap = __instance.m_MaxSprintStamina * (1f - reduction);
+		if (cap > 0f && __instance.m_SprintStamina > cap) __instance.m_SprintStamina = cap;
 	}
 }

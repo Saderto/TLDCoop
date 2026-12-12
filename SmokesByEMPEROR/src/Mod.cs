@@ -8,7 +8,7 @@ namespace SmokesByEMPEROR;
 /// <summary>Cigarettes, cigars and pipes: smoked on the move, held like a torch, with drags, exhaled smoke and the effects the owner chose.</summary>
 public class Mod : MelonMod
 {
-    public const string VersionText = "0.1.176";
+    public const string VersionText = "0.1.178";
 
     public static string Root => Path.Combine(MelonLoader.Utils.MelonEnvironment.ModsDirectory, "SmokesByEMPEROR");
 
@@ -38,6 +38,7 @@ public class Mod : MelonMod
 
     public override void OnUpdate()
     {
+        CollectionsViewport.ReadInput();
         try { Journal.Tick(); } catch (Exception e) { Safe.Log("Journal tick", e); }
         try { InspectIcon.Tick(); } catch (Exception e) { Safe.Log("Inspect icon", e); }
         try { Smoking.HealHand(); } catch (Exception e) { Safe.Log("Broken hand", e); }
@@ -99,6 +100,7 @@ public class Mod : MelonMod
 
     public override void OnLateUpdate()
     {
+        CollectionsViewport.Late();
         try
         {
             Smoking.LateTick();

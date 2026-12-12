@@ -1,10 +1,14 @@
-# TeaCoffeeByEMPEROR «Чай и кофе» 0.5.10
+# TeaCoffeeByEMPEROR «Чай и кофе» 0.5.11
+
+**0.5.11** — Свойства эффектов напитков доступны в меню статуса.
+
+**0.5.11** — Drink effects are described in the status menu.
 
 **0.5.10 (TLD 2.61):** адаптация сохранения и загрузки предметов к новому API игры; основные функции проверены в игре. DLL 0.5.9.
 
 **0.5.10 (TLD 2.61):** item save/load compatibility with the new game API; core functions tested in-game. DLL 0.5.9.
 
-[Скачать / Download 0.5.10](https://github.com/Saderto/TLDCoop/releases/download/v1.0/TeaCoffeeByEMPEROR-0.5.10.zip) · [Предыдущая версия / Previous version 0.5.9](https://github.com/Saderto/TLDCoop/releases/download/v1.0/TeaCoffeeByEMPEROR.zip)
+[Скачать / Download 0.5.11](https://github.com/Saderto/TLDCoop/releases/download/v1.0/TeaCoffeeByEMPEROR-0.5.11.zip) · [Предыдущая версия / Previous version 0.5.10](https://github.com/Saderto/TLDCoop/releases/download/v1.0/TeaCoffeeByEMPEROR-0.5.10.zip)
 
 В архив включена установленная текстура InstantaCup. / The package includes the installed InstantaCup texture.
 
