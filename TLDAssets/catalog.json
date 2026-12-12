@@ -190,9 +190,9 @@
   },
   {
    "id": "NoodlesByEMPEROR",
-   "zip": "NoodlesByEMPEROR.zip",
-   "version": "0.6.12",
-   "size": 103055332,
+   "zip": "NoodlesByEMPEROR-0.6.13.zip",
+   "version": "0.6.13",
+   "size": 103133063,
    "detect": "Mods/NoodlesByEMPEROR.dll",
    "needs": [
     "AfflictionComponent",

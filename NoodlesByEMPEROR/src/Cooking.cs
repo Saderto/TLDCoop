@@ -32,9 +32,16 @@ internal static class PotPatches
         raw = hot = null!;
         if (pot == null) return false;
         var g = pot.m_GearItemBeingCooked;
-        if (g == null || !Defs.Is(g, out raw) || raw.Kind != Kind.Noodle) return false;
+        if (g == null || !Defs.Is(g, out var def)) return false;
+        if (def.Kind == Kind.Brewed)
+        {
+            hot = def;
+            raw = Defs.ById(def.Raw)!;
+            return raw != null && raw.Kind == Kind.Noodle;
+        }
+        raw = def;
         hot = Defs.ById(raw.Brewed)!;
-        return hot != null;
+        return raw.Kind == Kind.Noodle && hot != null;
     }
 
     // ---------------------------------------------------------------- noodles seen in the pot

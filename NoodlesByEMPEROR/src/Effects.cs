@@ -62,11 +62,6 @@ public static class Effects
         }
         nextSync = 0f;
         Safe.Info($"Eaten {d.Id} x{share:0.00}: {(names.Count > 0 ? string.Join(", ", names) : "no extra effects")}");
-        if (names.Count > 0)
-        {
-            try { HUDMessage.AddMessage(string.Join("   ", names), 6f, false, false); }
-            catch (Exception e) { Safe.Log("Effects message", e); }
-        }
     }
 
     // ---- lines on the status screen (AfflictionComponent, as Snacks and Tea do): icon, name and time left. The truth is `left`, the lines follow it.
@@ -189,7 +184,6 @@ public static class Effects
         try
         {
             GameManager.GetHungerComponent().AddReserveCalories(calories * .15f);
-            HUDMessage.AddMessage(Texts.Russian ? $"Раскрытый аппетит: +{calories * .15f:0} ккал" : $"Whetted Appetite: +{calories * .15f:0} kcal", 4f, false, false);
         }
         catch (Exception e) { Safe.Log("Appetite", e); }
     }
@@ -243,11 +237,6 @@ public static class Effects
             float h = left[k] - dt;
             if (h > 0f) { left[k] = h; continue; }
             left.Remove(k);
-            if (Find(k) is { } f)
-            {
-                try { HUDMessage.AddMessage((Texts.Russian ? f.Ru + ": прошло" : f.En + ": worn off"), 4f, false, false); }
-                catch (Exception e) { Safe.Log("Effects end message", e); }
-            }
         }
     }
 
