@@ -1,4 +1,5 @@
 import base64
+import copy
 import hashlib
 import json
 import pathlib
@@ -41,7 +42,7 @@ with zipfile.ZipFile(old) as source:
     with zipfile.ZipFile(new, 'w') as target:
         for asset in source.infolist():
             assert not any(x in {'saves', 'userdata', 'state'} for x in asset.filename.lower().split('/'))
-            target.writestr(asset, result if asset.filename == dll else source.read(asset))
+            target.writestr(copy.copy(asset), result if asset.filename == dll else source.read(asset))
     with zipfile.ZipFile(new) as target:
         assert target.testzip() is None and target.read(dll) == result
         assert source.namelist() == target.namelist()
