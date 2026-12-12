@@ -40,11 +40,6 @@ public static class Effects
             left[f.Key] = Mathf.Max(left.TryGetValue(f.Key, out var h) ? h : 0f, f.Hours * share);
         }
         Safe.Info($"Drunk {d.Id} x{share:0.00}: {(names.Count > 0 ? string.Join(", ", names) : "no timed effects of its own")}");
-        if (names.Count > 0)
-        {
-            try { HUDMessage.AddMessage(string.Join("   ", names), 6f, false, false); }
-            catch (Exception e) { Safe.Log("Effects message", e); }
-        }
     }
 
     public static void Clear() { left.Clear(); lastHours = -1f; lastHp = -1f; RestoreMap(); RestoreFrost(); }
@@ -296,8 +291,6 @@ public static class Effects
             if (Find(k) is { } f)
             {
                 Safe.Info("Effect over: " + k);
-                try { HUDMessage.AddMessage(Texts.Russian ? f.Ru + ": прошло" : f.En + ": worn off", 4f, false, false); }
-                catch (Exception e) { Safe.Log("Effects end message", e); }
             }
         }
     }

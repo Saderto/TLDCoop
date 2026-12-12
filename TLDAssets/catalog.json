@@ -211,9 +211,9 @@
   },
   {
    "id": "TeaCoffeeByEMPEROR",
-   "zip": "TeaCoffeeByEMPEROR-0.5.10.zip",
-   "version": "0.5.10",
-   "size": 513262855,
+   "zip": "TeaCoffeeByEMPEROR-0.5.11.zip",
+   "version": "0.5.11",
+   "size": 513262714,
    "detect": "Mods/TeaCoffeeByEMPEROR.dll",
    "needs": [
     "AfflictionComponent",
