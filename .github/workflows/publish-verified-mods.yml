@@ -10,15 +10,9 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - mod: SmokesByEMPEROR
-            base: SmokesByEMPEROR-0.1.177.zip
-            asset: SmokesByEMPEROR-0.1.178.zip
           - mod: FoodPackByEMPEROR
             base: FoodPackByEMPEROR-1.1.15.zip
             asset: FoodPackByEMPEROR-1.1.16.zip
-          - mod: SnacksByEMPEROR
-            base: SnacksByEMPEROR.zip
-            asset: SnacksByEMPEROR-0.7.11.zip
     env:
       GH_TOKEN: ${{ github.token }}
       MOD: ${{ matrix.mod }}
@@ -32,9 +26,18 @@ jobs:
           set -euo pipefail
           gh release download v1.0 --repo "$GITHUB_REPOSITORY" --pattern "$BASE"
           python3 .github/release-staging/repack.py "$MOD"
-          gh release upload v1.0 "$ASSET" --clobber --repo "$GITHUB_REPOSITORY"
-          gh release download v1.0 --repo "$GITHUB_REPOSITORY" --pattern "$ASSET" -D uploaded
-          cmp "$ASSET" "uploaded/$ASSET"
+          expected=$(sha256sum "$ASSET" | cut -d " " -f 1)
+          export GODEBUG=http2client=0
+          for attempt in 1 2 3; do
+            existing=$(gh api "repos/$GITHUB_REPOSITORY/releases/tags/v1.0" --jq ".assets[] | select(.name == \"$ASSET\" and .state == \"uploaded\") | .digest" || true)
+            if [ "$existing" = "sha256:$expected" ] || gh release upload v1.0 "$ASSET" --clobber --repo "$GITHUB_REPOSITORY"; then
+              if gh release download v1.0 --repo "$GITHUB_REPOSITORY" --pattern "$ASSET" -D "uploaded-$attempt" && cmp "$ASSET" "uploaded-$attempt/$ASSET"; then
+                exit 0
+              fi
+            fi
+            sleep $((attempt * 3))
+          done
+          exit 1
   checksums:
     needs: packages
     runs-on: ubuntu-latest
